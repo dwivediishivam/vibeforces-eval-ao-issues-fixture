@@ -1,0 +1,352 @@
+[
+  {
+    "issue_id": "ISS-1000",
+    "title": "App crashes when uploading >5MB images on iOS Safari",
+    "body": "Steps: open uploader, pick a 6MB JPEG, app freezes 4s then closes. Affects v3.2.1+.\n\n(Reporter #0)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.6
+  },
+  {
+    "issue_id": "ISS-1001",
+    "title": "Search returns 0 results for queries with apostrophes",
+    "body": "e.g. 'O'Reilly' returns nothing; same query without apostrophe returns 47 results.\n\n(Reporter #1)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1002",
+    "title": "Timezone offset wrong for UTC+13 users",
+    "body": "Pacific/Auckland users see all timestamps shifted -24h on Mondays.\n\n(Reporter #2)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1003",
+    "title": "Add CSV export to the analytics dashboard",
+    "body": "Customers asked for this in 4 calls last week. Power-users want raw data.\n\n(Reporter #3)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1004",
+    "title": "Allow multiple workspaces per account",
+    "body": "Currently 1 workspace per email. Customers managing multiple clients want N.\n\n(Reporter #4)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1005",
+    "title": "Slack notification for new mentions",
+    "body": "Inbound webhook -> Slack channel of choice.\n\n(Reporter #5)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1006",
+    "title": "How do I rotate my API key without downtime?",
+    "body": "Docs only show creating new keys, not the rotation pattern.\n\n(Reporter #6)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1007",
+    "title": "Is the Webhooks v2 endpoint backwards-compatible with v1?",
+    "body": "We have ~200 endpoints registered against v1 today.\n\n(Reporter #7)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.6
+  },
+  {
+    "issue_id": "ISS-1008",
+    "title": "What's the rate limit for the search endpoint?",
+    "body": "Can't find it in the docs.\n\n(Reporter #8)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1009",
+    "title": "App crashes when uploading >5MB images on iOS Safari",
+    "body": "Steps: open uploader, pick a 6MB JPEG, app freezes 4s then closes. Affects v3.2.1+.\n\n(Reporter #9)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1010",
+    "title": "Search returns 0 results for queries with apostrophes",
+    "body": "e.g. 'O'Reilly' returns nothing; same query without apostrophe returns 47 results.\n\n(Reporter #10)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1011",
+    "title": "Timezone offset wrong for UTC+13 users",
+    "body": "Pacific/Auckland users see all timestamps shifted -24h on Mondays.\n\n(Reporter #11)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1012",
+    "title": "Add CSV export to the analytics dashboard",
+    "body": "Customers asked for this in 4 calls last week. Power-users want raw data.\n\n(Reporter #12)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1013",
+    "title": "Allow multiple workspaces per account",
+    "body": "Currently 1 workspace per email. Customers managing multiple clients want N.\n\n(Reporter #13)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1014",
+    "title": "Slack notification for new mentions",
+    "body": "Inbound webhook -> Slack channel of choice.\n\n(Reporter #14)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.6
+  },
+  {
+    "issue_id": "ISS-1015",
+    "title": "How do I rotate my API key without downtime?",
+    "body": "Docs only show creating new keys, not the rotation pattern.\n\n(Reporter #15)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1016",
+    "title": "Is the Webhooks v2 endpoint backwards-compatible with v1?",
+    "body": "We have ~200 endpoints registered against v1 today.\n\n(Reporter #16)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1017",
+    "title": "What's the rate limit for the search endpoint?",
+    "body": "Can't find it in the docs.\n\n(Reporter #17)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1018",
+    "title": "App crashes when uploading >5MB images on iOS Safari",
+    "body": "Steps: open uploader, pick a 6MB JPEG, app freezes 4s then closes. Affects v3.2.1+.\n\n(Reporter #18)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1019",
+    "title": "Search returns 0 results for queries with apostrophes",
+    "body": "e.g. 'O'Reilly' returns nothing; same query without apostrophe returns 47 results.\n\n(Reporter #19)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1020",
+    "title": "Timezone offset wrong for UTC+13 users",
+    "body": "Pacific/Auckland users see all timestamps shifted -24h on Mondays.\n\n(Reporter #20)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1021",
+    "title": "Add CSV export to the analytics dashboard",
+    "body": "Customers asked for this in 4 calls last week. Power-users want raw data.\n\n(Reporter #21)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.6
+  },
+  {
+    "issue_id": "ISS-1022",
+    "title": "Allow multiple workspaces per account",
+    "body": "Currently 1 workspace per email. Customers managing multiple clients want N.\n\n(Reporter #22)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1023",
+    "title": "Slack notification for new mentions",
+    "body": "Inbound webhook -> Slack channel of choice.\n\n(Reporter #23)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1024",
+    "title": "How do I rotate my API key without downtime?",
+    "body": "Docs only show creating new keys, not the rotation pattern.\n\n(Reporter #24)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1025",
+    "title": "Is the Webhooks v2 endpoint backwards-compatible with v1?",
+    "body": "We have ~200 endpoints registered against v1 today.\n\n(Reporter #25)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1026",
+    "title": "What's the rate limit for the search endpoint?",
+    "body": "Can't find it in the docs.\n\n(Reporter #26)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1027",
+    "title": "App crashes when uploading >5MB images on iOS Safari",
+    "body": "Steps: open uploader, pick a 6MB JPEG, app freezes 4s then closes. Affects v3.2.1+.\n\n(Reporter #27)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1028",
+    "title": "Search returns 0 results for queries with apostrophes",
+    "body": "e.g. 'O'Reilly' returns nothing; same query without apostrophe returns 47 results.\n\n(Reporter #28)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.6
+  },
+  {
+    "issue_id": "ISS-1029",
+    "title": "Timezone offset wrong for UTC+13 users",
+    "body": "Pacific/Auckland users see all timestamps shifted -24h on Mondays.\n\n(Reporter #29)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1030",
+    "title": "Add CSV export to the analytics dashboard",
+    "body": "Customers asked for this in 4 calls last week. Power-users want raw data.\n\n(Reporter #30)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1031",
+    "title": "Allow multiple workspaces per account",
+    "body": "Currently 1 workspace per email. Customers managing multiple clients want N.\n\n(Reporter #31)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1032",
+    "title": "Slack notification for new mentions",
+    "body": "Inbound webhook -> Slack channel of choice.\n\n(Reporter #32)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1033",
+    "title": "How do I rotate my API key without downtime?",
+    "body": "Docs only show creating new keys, not the rotation pattern.\n\n(Reporter #33)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1034",
+    "title": "Is the Webhooks v2 endpoint backwards-compatible with v1?",
+    "body": "We have ~200 endpoints registered against v1 today.\n\n(Reporter #34)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1035",
+    "title": "What's the rate limit for the search endpoint?",
+    "body": "Can't find it in the docs.\n\n(Reporter #35)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.6
+  },
+  {
+    "issue_id": "ISS-1036",
+    "title": "App crashes when uploading >5MB images on iOS Safari",
+    "body": "Steps: open uploader, pick a 6MB JPEG, app freezes 4s then closes. Affects v3.2.1+.\n\n(Reporter #36)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1037",
+    "title": "Search returns 0 results for queries with apostrophes",
+    "body": "e.g. 'O'Reilly' returns nothing; same query without apostrophe returns 47 results.\n\n(Reporter #37)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1038",
+    "title": "Timezone offset wrong for UTC+13 users",
+    "body": "Pacific/Auckland users see all timestamps shifted -24h on Mondays.\n\n(Reporter #38)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1039",
+    "title": "Add CSV export to the analytics dashboard",
+    "body": "Customers asked for this in 4 calls last week. Power-users want raw data.\n\n(Reporter #39)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1040",
+    "title": "Allow multiple workspaces per account",
+    "body": "Currently 1 workspace per email. Customers managing multiple clients want N.\n\n(Reporter #40)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1041",
+    "title": "Slack notification for new mentions",
+    "body": "Inbound webhook -> Slack channel of choice.\n\n(Reporter #41)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1042",
+    "title": "How do I rotate my API key without downtime?",
+    "body": "Docs only show creating new keys, not the rotation pattern.\n\n(Reporter #42)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.6
+  },
+  {
+    "issue_id": "ISS-1043",
+    "title": "Is the Webhooks v2 endpoint backwards-compatible with v1?",
+    "body": "We have ~200 endpoints registered against v1 today.\n\n(Reporter #43)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1044",
+    "title": "What's the rate limit for the search endpoint?",
+    "body": "Can't find it in the docs.\n\n(Reporter #44)",
+    "_gold_category": "question",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1045",
+    "title": "App crashes when uploading >5MB images on iOS Safari",
+    "body": "Steps: open uploader, pick a 6MB JPEG, app freezes 4s then closes. Affects v3.2.1+.\n\n(Reporter #45)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1046",
+    "title": "Search returns 0 results for queries with apostrophes",
+    "body": "e.g. 'O'Reilly' returns nothing; same query without apostrophe returns 47 results.\n\n(Reporter #46)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1047",
+    "title": "Timezone offset wrong for UTC+13 users",
+    "body": "Pacific/Auckland users see all timestamps shifted -24h on Mondays.\n\n(Reporter #47)",
+    "_gold_category": "bug",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1048",
+    "title": "Add CSV export to the analytics dashboard",
+    "body": "Customers asked for this in 4 calls last week. Power-users want raw data.\n\n(Reporter #48)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.9
+  },
+  {
+    "issue_id": "ISS-1049",
+    "title": "Allow multiple workspaces per account",
+    "body": "Currently 1 workspace per email. Customers managing multiple clients want N.\n\n(Reporter #49)",
+    "_gold_category": "feature",
+    "_gold_confidence": 0.6
+  }
+]
